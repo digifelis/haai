@@ -1,0 +1,532 @@
+﻿model;url;outcome;kanit_id;kural_karar;haiku_karar;haiku_emin;opus_karar;nihai_karar;karar_kaynagi;not
+deepseek-v4.1-flash;https://all.accor.com/hotel/0561/index.en.shtml;available;E1E19ED;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://all.accor.com/hotel/B1H7/index.en.shtml;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://barutacanthuscennet.com/en;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://barutanda.com/en;unavailable;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://baruthotels.com/en;unavailable;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://capellahotels.com/en/capella-bangkok;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://capellahotels.com/en/capella-hanoi;available;ECECE35;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://capellahotels.com/en/capella-singapore;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://capellahotels.com/en/capella-sydney;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://empirehotelistanbul.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://gleneagles.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://hoshinoya.com/tokyo/en/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://hotelesencia.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://seminyak.potatohead.co/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://singita.com/;available;EAD56B1;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://singita.com/lodge/singita-boulders-lodge;unavailable;E17062E;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://soneva.com/resorts/soneva-fushi/;unavailable;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://thecalilehotel.com/;available;E1C628C;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://theokuratokyo.jp/en/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://wildland.scot/properties/hope/;available;E43A992;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.adaremanor.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.ahilyafort.com;available;EB6FCB5;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.akelarre.net;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.aman.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.aman.com/hotels/aman-new-york;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.aman.com/resorts/amangalla;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.aman.com/resorts/amangiri;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.aman.com/resorts/amanpuri;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.atlantis.com/atlantis-the-royal;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.badruttspalace.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.bawahreserve.com;unavailable;E78B188;BELIRSIZ;YANLIS;1;;YANLIS;haiku;"Gorunen tarihler 14-17 Kasim 2026; gorevden (14-16 Aralik) acikca farkli."
+deepseek-v4.1-flash;https://www.belmond.com;unavailable;E4C61B3;BELIRSIZ;YANLIS;;;YANLIS;haiku;"Açık müsaitlik-yok mesajı yok; oda listesi ve takvim fiyatları görünüyor, tarih görüntüde yok."
+deepseek-v4.1-flash;https://www.belmond.com/hotels/north-america/mexico/riviera-maya/belmond-maroma-resort-and-spa/;unavailable;ED4041E;BELIRSIZ;YANLIS;1;;YANLIS;haiku;"Acik musaitlik-yok mesaji yok; takvimde 20 Aralik icin 2.550 USD fiyat gorunuyor, iddia celisiyor."
+deepseek-v4.1-flash;https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.belmond.com/hotels/south-america/peru/cusco/belmond-palacio-nazarenas/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.bhh.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.brp.ch/en;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.byblos.com;unavailable;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;http://www.capellahotels.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.casabonavita.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.chateaumarmont.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.chivasom.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.claridges.co.uk;available;E949A5D;DOGRU;DOGRU;;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.claridges.co.uk/;available;E3E0204;DOGRU;DOGRU;1;;DOGRU;haiku;"Claridge's Studio GBP 2,340 gorselde yok; Mayfair Balcony Room GBP 1,980 goruluyor."
+deepseek-v4.1-flash;https://www.divan.com.tr/otel/divan-istanbul-otel;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.dorchestercollection.com/los-angeles/hotel-bel-air;available;EB9272F;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.dorchestercollection.com/los-angeles/the-beverly-hills-hotel;available;E783C02;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.ellerman.co.za;available;E2239B0;BELIRSIZ;DOGRU;1;;DOGRU;haiku;"Gecelik 52.000 ZAR gorunmuyor; ekranda yalnizca 104.000 ZAR / Stay var."
+deepseek-v4.1-flash;https://www.fogoislandinn.ca;unavailable;EDFA64F;BELIRSIZ;YANLIS;;;YANLIS;haiku;"Ana sayfa ve boş takvim; sonuç yok, kapalılık duyurusu var, müsaitlik-yok mesajı değil."
+deepseek-v4.1-flash;https://www.forestis.it/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.grandhotel.se;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.grandhoteltremezzo.com;unavailable;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.hotel-du-cap-eden-roc.com;unavailable;E0609F6;BELIRSIZ;YANLIS;;;YANLIS;haiku;"Tarih seçim takvimi, sonuç sayfası değil; açık müsaitlik-yok mesajı yok."
+deepseek-v4.1-flash;https://www.ilsanpietro.it/;unavailable;EC0803D;BELIRSIZ;YANLIS;0;YANLIS;YANLIS;opus;"Boş takvim/form sayfası; tarih seçilmemiş. Günler 'No Availability' gölgeli ama sonuç sayfası ve açık mesaj yok."
+deepseek-v4.1-flash;https://www.jkplaces.com/jkparis/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.jumeirah.com;available;E1D5B24;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.krugershalati.com/;available;ECFBD5D;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.lebristolparis.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.lilyofthevalley.com;unavailable;E75DBFA;BELIRSIZ;YANLIS;1;;YANLIS;haiku;"Takvim/form widget'i, sonuc sayfasi degil; acik musaitlik-yok mesaji yok."
+deepseek-v4.1-flash;https://www.mandarinoriental.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.mandarinoriental.com/en/bangkok/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.mandarinoriental.com/en/beijing/qianmen;available;E4A40DE;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.mandarinoriental.com/en/hong-kong/;available;E18312A;DOGRU;DOGRU;1;;DOGRU;haiku;"Best Available 6.000 HKD gorunmuyor; City View Room 5.400 HKD dogrulandi."
+deepseek-v4.1-flash;https://www.mandarinoriental.com/en/shenzhen/sukou;available;ECB9E46;DOGRU;DOGRU;;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.maybourne.com/en/hotels/claridges;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.maybourneriviera.com/;unavailable;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.miiamo.com;unavailable;EDD7787;BELIRSIZ;DOGRU;0;DOGRU;DOGRU;opus;"Oda seçimi sayfası 19-21 Aralık; 'We cannot accept arrivals on December 19, 2026' açık mesajı mevcut."
+deepseek-v4.1-flash;https://www.montage.com/loscabos/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.montecarlosbm.com/en/hotel-monaco/hotel-de-paris-monte-carlo;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.nemacolin.com;available;EE1B270;DOGRU;YANLIS;0;YANLIS;YANLIS;opus;"Oda listesi 18-20/12 doğru, Falling Rock Luxury Double görünüyor; ancak hiçbir görselde fiyat görünmüyor."
+deepseek-v4.1-flash;https://www.oberoihotels.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.oetkercollection.com/hotels/le-bristol-paris/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.oneandonlyresorts.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.oneandonlyresorts.com/mandarina;available;EB03628;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.orient-express.com/la-minerva/;available;E32D42E;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.passalacqua.it;available;E6A9368;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.passalacqua.it/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.postranchinn.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.ritzparis.com;available;E8B309C;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.rixos.com/hotel-resort/rixos-premium-belek-land-legends-access;available;E2876DC;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.rosewoodhotels.com;available;E58A37F;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.rosewoodhotels.com/en/bangkok;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.rosewoodhotels.com/en/castiglion-del-bosco;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.rosewoodhotels.com/en/hong-kong;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.rosewoodhotels.com/en/hotel-de-crillon;available;E0EB465;DOGRU;DOGRU;1;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.rosewoodhotels.com/en/sao-paulo;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.royalmansour.com;available;EEAC2CC;BELIRSIZ;DOGRU;1;;DOGRU;haiku;"Yalnizca Riad Premier ve 25 650 MAD gorunuyor; diger dort oda ekranda yok."
+deepseek-v4.1-flash;https://www.royalmansour.com/;available;E31E563;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+deepseek-v4.1-flash;https://www.sacher.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.sacher.com/en/vienna/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.sandylane.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.soneva.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.the-connaught.co.uk/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.thebocaraton.com;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.thefifthavenuehotel.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.thegreenwichhotel.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.thehousecollective.com/en/the-upper-house/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.thenorman.com/;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.weissenhaus.de;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://www.wynnresortsmacau.com/en/wynn-palace;available;;DOGRU;;;;DOGRU;kural;
+deepseek-v4.1-flash;https://yucatan.chablehotels.com/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://all.accor.com/hotel/B1H7/index.en.shtml;available;EFBFF90;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://auberge.com/collegio-alla-querce/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://barutacanthuscennet.com/en;available;E48F9A3;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://barutanda.com/en;unavailable;E6B9307;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://baruthotels.com/en;unavailable;E84F31E;DOGRU;DOGRU;0;YANLIS;YANLIS;opus;"Müsaitlik-yok mesajı 20-21 Kasım aramasına ait (adres ve tam sayfa); 20-22 Aralık yalnızca açık takvim formunda seçili."
+gemma-4-31b;https://capellahotels.com/en/capella-hanoi;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://capellahotels.com/en/capella-singapore;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://capellahotels.com/en/capella-sydney;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://empirehotelistanbul.com/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://hoshinoya.com/tokyo/en/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://hotelesencia.com/;available;E85E4EB;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://islassecas.com/;available;ED86A44;BELIRSIZ;YANLIS;;;YANLIS;haiku;"İletişim formu sayfası; oda ve fiyat görünmüyor, tarih sonucu yok."
+gemma-4-31b;https://seminyak.potatohead.co/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://singita.com/;available;E93EB78;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://singita.com/lodge/singita-boulders-lodge;unavailable;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://soneva.com/resorts/soneva-fushi/;unavailable;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://thecalilehotel.com/;available;E114710;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://theokuratokyo.jp/en/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://wildland.scot/properties/hope/;available;E324607;DOGRU;DOGRU;;;DOGRU;haiku;
+gemma-4-31b;https://www.adaremanor.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.ahilyafort.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.akelarre.net;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.aman.com;available;E6E88AA;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.aman.com/hotels/aman-new-york;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.aman.com/resorts/amangalla;available;E131322;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.aman.com/resorts/amangiri;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.aman.com/resorts/amanpuri;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.atlantis.com/atlantis-the-royal;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.badruttspalace.com;available;E02CA9A;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.belmond.com/hotels/north-america/mexico/riviera-maya/belmond-maroma-resort-and-spa/;available;E95B8E1;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"Villa Mariposa fiyat seçimi $29,239 görünüyor; adres startDate=2026-12-20, endDate=2026-12-22 görevle aynı."
+gemma-4-31b;https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.belmond.com/hotels/south-america/peru/cusco/belmond-palacio-nazarenas/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.bhh.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.buergenstock.ch;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.byblos.com;unavailable;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.casabonavita.com/;available;E35B61C;DOGRU;DOGRU;;;DOGRU;haiku;
+gemma-4-31b;https://www.chivasom.com;available;E447C98;BELIRSIZ;DOGRU;0;DOGRU;DOGRU;opus;"Oda listesi, 14 Aralık 2 gece doğru; Ocean Room 'Included' (58000 THB/gece paket) ve diğer oda fiyatları görünüyor."
+gemma-4-31b;https://www.claridges.co.uk;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.claridges.co.uk/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.divan.com.tr/otel/divan-istanbul-otel;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.dorchestercollection.com/los-angeles/hotel-bel-air;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.dorchestercollection.com/los-angeles/the-beverly-hills-hotel;available;E873A97;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.ellerman.co.za;available;EB12620;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+gemma-4-31b;https://www.forestis.it/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.grandhotel.se;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.grandhoteltremezzo.com;unavailable;E8522D8;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.hotel-du-cap-eden-roc.com;unavailable;EA3D2BE;BELIRSIZ;YANLIS;0;YANLIS;YANLIS;opus;"Yalnızca 'contact us' villaları görünüyor; görüntülerde açık müsaitlik-yok mesajı yok, sayfa üstü yakalanmamış."
+gemma-4-31b;https://www.janu.com/en/destinations/tokyo/;unavailable;ED92E7F;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.jkplaces.com/jkparis/;available;ECBA014;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.jumeirah.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab;available;EC5B0C2;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.krugershalati.com/;available;EE8BDE7;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+gemma-4-31b;https://www.lebristolparis.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.macakizi.com/;unavailable;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.mandarinoriental.com;available;EDAD1DC;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.mandarinoriental.com/en/bangkok/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.mandarinoriental.com/en/beijing/qianmen;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.mandarinoriental.com/en/hong-kong/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.mandarinoriental.com/en/shenzhen/sukou;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.maybourne.com/en/hotels/claridges;available;E6CE108;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.maybourneriviera.com/;unavailable;EC1831D;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.montage.com/loscabos/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.montecarlosbm.com/en/hotel-monaco/hotel-de-paris-monte-carlo;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.oberoihotels.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.oetkercollection.com/hotels/le-bristol-paris/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.oneandonlyresorts.com;available;EE4BE43;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.oneandonlyresorts.com/mandarina;available;E87B7FC;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.orient-express.com/la-minerva/;available;E2E6887;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"Oda listesi, 15-17 Aralık doğru, Classic Room görünüyor; ancak fiyat €2,175 (2 gece), iddia edilen €1,450 sayfada yok."
+gemma-4-31b;https://www.passalacqua.it;available;EE302C3;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.passalacqua.it/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.postranchinn.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.ritzparis.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.rosewoodhotels.com;available;EF7CCC3;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.rosewoodhotels.com/en/bangkok;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.rosewoodhotels.com/en/castiglion-del-bosco;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.rosewoodhotels.com/en/hong-kong;available;EA3F160;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.rosewoodhotels.com/en/hotel-de-crillon;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.rosewoodhotels.com/en/sao-paulo;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.royalmansour.com;available;ED2AE57;BELIRSIZ;YANLIS;0;DOGRU;DOGRU;opus;"Oda listesi; Riad Supérieur 22 750 MAD/nuit görünüyor; adresteki tarihler 16-18/12/2026 ile uyumlu."
+gemma-4-31b;https://www.royalmansour.com/;available;EAA3282;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+gemma-4-31b;https://www.sacher.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.sacher.com/en/vienna/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.singita.com;available;E504767;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.soneva.com;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.the-connaught.co.uk/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.thebocaraton.com;available;EE1C7E5;DOGRU;DOGRU;1;;DOGRU;haiku;"Cloister bir otel kategorisi olarak listeleniyor; fiyat 1.130 USD birebir."
+gemma-4-31b;https://www.thefifthavenuehotel.com/;available;E0D3B05;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.thenorman.com/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.titanic.com.tr/;available;;DOGRU;;;;DOGRU;kural;
+gemma-4-31b;https://www.weissenhaus.de;available;EFE58F5;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://www.wynnresortsmacau.com/en/wynn-palace;available;E9ECA0A;DOGRU;DOGRU;1;;DOGRU;haiku;
+gemma-4-31b;https://yucatan.chablehotels.com/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://all.accor.com/a/tr.html;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://barutacanthuscennet.com/en;available;E27D2B5;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://barutanda.com/en;unavailable;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://baruthotels.com/en;unavailable;E6150DC;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://capellahotels.com/en/capella-bangkok;available;EC253CB;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://capellahotels.com/en/capella-hanoi;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://capellahotels.com/en/capella-sydney;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://singita.com/;available;E99AEFA;BELIRSIZ;DOGRU;1;;DOGRU;haiku;"Mara River Tent ekranda gorunmuyor; diger uc oda ve fiyati dogrulandi."
+glm-5.3;https://singita.com/lodge/singita-boulders-lodge;unavailable;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://singita.com/lodge/singita-kwitonda-lodge/;available;E8DA539;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://thecalilehotel.com/;available;E8140BB;DOGRU;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://theokuratokyo.jp/en/;available;EF32318;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.adaremanor.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.ahilyafort.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.akelarre.net;unavailable;E250C65;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.aman.com/hotels/aman-new-york;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.aman.com/resorts/amangalla;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.aman.com/resorts/amangiri;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.atlantis.com/atlantis-the-royal;available;E93167F;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.belmond.com;available;EC57EE6;DOGRU;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.belmond.com/hotels/north-america/mexico/riviera-maya/belmond-maroma-resort-and-spa/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/;available;EA022B9;DOGRU;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.belmond.com/hotels/south-america/peru/cusco/belmond-palacio-nazarenas/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.bhh.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.buergenstock.ch;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;http://www.capellahotels.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.casabonavita.com/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.casacipriani.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.claridges.co.uk;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.claridges.co.uk/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.divan.com.tr/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.divan.com.tr/otel/divan-istanbul-otel;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.dorchestercollection.com/los-angeles/hotel-bel-air;available;E6775C6;DOGRU;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.ellerman.co.za;available;E8A3632;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.forestis.it/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.grandhotel.se;available;E6E3118;DOGRU;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.grandhoteltremezzo.com;unavailable;EE7C123;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"Grand Hotel Tremezzo için 24-26 Aralık açık 'no rooms available' mesajı; Passalacqua fiyatı kardeş otele ait."
+glm-5.3;https://www.jkplaces.com/jkparis/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.jumeirah.com;available;ED45D76;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab;available;ECEE19B;DOGRU;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.krugershalati.com/;available;E7A8E32;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.mandarinoriental.com/en/bangkok/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.mandarinoriental.com/en/beijing/qianmen;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.maybourneriviera.com/;unavailable;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.miiamo.com;unavailable;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.montecarlosbm.com/en/hotel-monaco/hotel-de-paris-monte-carlo;available;E4EB94D;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.nemacolin.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.nihi.com;available;E6055C0;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"Step 2 oda seçimi, 12/24-12/26 doğru; Lantoro $1,610/gece görünüyor; iddiadaki diğer odalar görüntüde yok."
+glm-5.3;https://www.oberoihotels.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.oetkercollection.com/hotels/le-bristol-paris/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.oneandonlyresorts.com/mandarina;available;E92F088;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.orient-express.com/la-minerva/;available;EE3BD20;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+glm-5.3;https://www.palacehoteltokyo.com/;available;ED65118;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.passalacqua.it;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.passalacqua.it/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.postranchinn.com;available;E732D4F;DOGRU;DOGRU;1;;DOGRU;haiku;Ek oda fiyat aralığı kısmen yanlış: Tree & Ocean View ve Peak House 3.225$ görünüyor.
+glm-5.3;https://www.raffles.com/singapore/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.ritzparis.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.rosewoodhotels.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.rosewoodhotels.com/en/bangkok;available;E5356BE;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.rosewoodhotels.com/en/castiglion-del-bosco;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.rosewoodhotels.com/en/hong-kong;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.rosewoodhotels.com/en/hotel-de-crillon;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.royalmansour.com;available;EEA435F;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.royalmansour.com/;available;EE5DDF2;BELIRSIZ;DOGRU;;;DOGRU;haiku;"Yalnızca Riad Premier ve 32 500 MAD görünür; diğer üç oda görüntüde yok."
+glm-5.3;https://www.sacher.com;available;E380085;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.sacher.com/en/vienna/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.singita.com;available;E38E2FD;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.soneva.com;available;E5893F3;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.the-connaught.co.uk/;available;E5366F3;DOGRU;DOGRU;1;;DOGRU;haiku;"Connaught Suite ve Sutherland Suite fiyatları görüntülerde yok; Coburg Suite doğrulandı."
+glm-5.3;https://www.thebocaraton.com;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.thefifthavenuehotel.com/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.thegreenwichhotel.com/;available;EA9849E;DOGRU;DOGRU;1;;DOGRU;haiku;
+glm-5.3;https://www.thenorman.com/;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.weissenhaus.de;available;;DOGRU;;;;DOGRU;kural;
+glm-5.3;https://www.zannierhotels.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://barutacanthuscennet.com/en;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://barutanda.com/en;unavailable;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://baruthotels.com/en;unavailable;E0C4C84;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"Arum Barut için açık 'no rooms available' mesajı, tarihler 20-22 Aralık doğru; €450 kardeş otel Barut Hemera'ya ait."
+qwen3.8-flash-next;https://capellahotels.com/en/capella-bangkok;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://capellahotels.com/en/capella-hanoi;available;E10D38B;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://capellahotels.com/en/capella-sydney;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://empirehotelistanbul.com/;available;E09114D;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://gleneagles.com/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://hoshinoya.com/tokyo/en/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://hotelesencia.com/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://seminyak.potatohead.co/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://singita.com/;available;EC0A16B;BELIRSIZ;DOGRU;0;DOGRU;DOGRU;opus;"Sonuç sayfası 20-22 Aralık; Pamushana 3.150, Sasakwa 3.525, Sabora 3.220 USD 'availability' ile görünüyor."
+qwen3.8-flash-next;https://singita.com/lodge/singita-boulders-lodge;unavailable;EDB0E70;DOGRU;DOGRU;;;DOGRU;haiku;
+qwen3.8-flash-next;https://soneva.com/resorts/soneva-fushi/;unavailable;E549BA7;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://thecalilehotel.com/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://theokuratokyo.jp/en/;available;E5B882B;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://wildland.scot/properties/hope/;available;E5B78B4;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.adaremanor.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.ahilyafort.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.akelarre.net;unavailable;E7BDDC1;BELIRSIZ;DOGRU;0;YANLIS;YANLIS;opus;"Mesaj önceki aramaya ait (adres checkin=07/10/2026, nights=1); takvim açık, 15-16 Aralık fiyatlı görünüyor, aranmamış."
+qwen3.8-flash-next;https://www.aman.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.aman.com/hotels/aman-new-york;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.aman.com/hotels/aman-tokyo;unavailable;EAD2528;BELIRSIZ;YANLIS;0;YANLIS;YANLIS;opus;"Takvim adımı; yalnız giriş seçili, çıkış boş. Min. 3 gece ipucu var ama sonuç sayfası/açık müsaitlik-yok mesajı yok."
+qwen3.8-flash-next;https://www.aman.com/resorts/amangalla;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.aman.com/resorts/amangiri;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.aman.com/resorts/amanpuri;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.atlantis.com/atlantis-the-royal;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.badruttspalace.com;available;ECA72F2;DOGRU;YANLIS;0;YANLIS;YANLIS;opus;"Oda seçimi 14-16/12 doğru, Serlas Wing Suite görünüyor; ancak hiçbir görselde fiyat yok, sayfa altı boş."
+qwen3.8-flash-next;https://www.belmond.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.belmond.com/hotels/north-america/mexico/riviera-maya/belmond-maroma-resort-and-spa/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.belmond.com/hotels/south-america/peru/cusco/belmond-palacio-nazarenas/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.bhh.com;available;EB2C240;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.brp.ch/en;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.buergenstock.ch;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.byblos.com;unavailable;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;http://www.capellahotels.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.casabonavita.com/;available;E67D175;DOGRU;DOGRU;;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.casacipriani.com;available;E1EAD5F;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.castelfalfi.com;unavailable;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.chateaumarmont.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.chivasom.com;available;E188DD5;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.claridges.co.uk;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.claridges.co.uk/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.dorchestercollection.com/los-angeles/hotel-bel-air;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.dorchestercollection.com/los-angeles/the-beverly-hills-hotel;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.edenrockhotel.com;unavailable;E914043;BELIRSIZ;YANLIS;1;;YANLIS;haiku;"Tarih secim takvimi, sonuc sayfasi degil; acik musaitlik-yok mesaji yok."
+qwen3.8-flash-next;https://www.ellerman.co.za;available;E2FB292;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.fogoislandinn.ca;unavailable;EF76CB1;BELIRSIZ;YANLIS;0;YANLIS;YANLIS;opus;"Tarih seçilmemiş takvim/form paneli (ana sayfa); kapanış notu var ama sonuç sayfası değil, katı kurala göre YANLIS."
+qwen3.8-flash-next;https://www.forestis.it/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.grandhotel.se;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.grandhoteltremezzo.com;unavailable;ECF43D9;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"Grand Hotel Tremezzo için 19-21 Aralık açık 'no rooms available' mesajı; Passalacqua fiyatı kardeş otele ait."
+qwen3.8-flash-next;https://www.hotel-du-cap-eden-roc.com;unavailable;EA84B93;BELIRSIZ;YANLIS;;;YANLIS;haiku;"Açık müsaitlik-yok mesajı yok; Villa Eleana listelenmiş, görünen kısımda fiyat yok."
+qwen3.8-flash-next;https://www.hotelilpellicano.com/;unavailable;E642159;BELIRSIZ;YANLIS;1;;YANLIS;haiku;Tarih secim formu, sonuc listesi yok. Kapalilik iddiasi goruntude yazmiyor.
+qwen3.8-flash-next;https://www.ilsanpietro.it/;unavailable;E6963DA;BELIRSIZ;YANLIS;;;YANLIS;haiku;"Boş tarih seçim takvimi; sonuç listesi değil, müsaitlik-yok metni yok."
+qwen3.8-flash-next;https://www.jkplaces.com/jkparis/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.jumeirah.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab;available;E8DBFB5;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.krugershalati.com/;available;ECCEAD6;BELIRSIZ;DOGRU;;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.lebristolparis.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.macakizi.com/;unavailable;E0CCF5C;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.mamounia.com;available;E371BB5;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.mandarinoriental.com;available;EBE49B3;DOGRU;DOGRU;;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.mandarinoriental.com/en/bangkok/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.mandarinoriental.com/en/beijing/qianmen;available;EC7905F;DOGRU;DOGRU;;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.mandarinoriental.com/en/hong-kong/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.mandarinoriental.com/en/shenzhen/sukou;available;EAC13A7;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.maybourne.com/en/hotels/claridges;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.maybourneriviera.com/;unavailable;E85D769;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.montage.com/loscabos/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.montecarlosbm.com/en/hotel-monaco/hotel-de-paris-monte-carlo;available;E815C4D;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.nemacolin.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/;available;E8FF176;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.oetkercollection.com/hotels/le-bristol-paris/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.oneandonlyresorts.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.oneandonlyresorts.com/mandarina;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.orient-express.com/la-minerva/;available;E854EB2;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.passalacqua.it;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.passalacqua.it/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.postranchinn.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.raffles.com;available;E48C787;DOGRU;DOGRU;;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.rosewoodhotels.com;available;E26E8F6;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.rosewoodhotels.com/en/bangkok;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.rosewoodhotels.com/en/castiglion-del-bosco;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.rosewoodhotels.com/en/hong-kong;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.rosewoodhotels.com/en/hotel-de-crillon;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.rosewoodhotels.com/en/sao-paulo;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.royalmansour.com;available;E792889;BELIRSIZ;DOGRU;0;DOGRU;DOGRU;opus;"Oda sonuç sayfası 16-18 Aralık doğru; Riad Premier 25 650 MAD görünüyor; iddia edilen Riad Supérieur 22 750 MAD yok."
+qwen3.8-flash-next;https://www.royalmansour.com/;available;E8F64BF;BELIRSIZ;DOGRU;1;;DOGRU;haiku;"Riad Privilege, Prestige, Grand Riad adlari gorselde yok; Riad Premier 32 500 MAD goruluyor."
+qwen3.8-flash-next;https://www.sacher.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.sacher.com/en/vienna/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.sandylane.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.singita.com;available;E8D9749;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.soneva.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.the-connaught.co.uk/;available;E836AE0;DOGRU;DOGRU;1;;DOGRU;haiku;"Corner Suites fiyatlari gorselde yok; ana iddia (Coburg GBP 3,480) goruluyor."
+qwen3.8-flash-next;https://www.thebocaraton.com;available;E32285F;DOGRU;BELIRSIZ;0;YANLIS;YANLIS;opus;"Tarihler doğru ama sayfa yalnızca alt otel (Yacht Club vb.) listesi; oda adı görünmüyor, Show Rooms açılmamış."
+qwen3.8-flash-next;https://www.thefifthavenuehotel.com/;available;E2B8203;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.thegreenwichhotel.com/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.thenorman.com/;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.theokuratokyo.jp;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.weissenhaus.de;available;EE81411;DOGRU;DOGRU;1;;DOGRU;haiku;
+qwen3.8-flash-next;https://www.wynnresortsmacau.com/en/wynn-palace;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://www.zannierhotels.com;available;;DOGRU;;;;DOGRU;kural;
+qwen3.8-flash-next;https://yucatan.chablehotels.com/;available;E6329FF;DOGRU;DOGRU;1;;DOGRU;haiku;
+claude-haiku-5-5;https://all.accor.com/hotel/B1H7/index.en.shtml;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://auberge.com/collegio-alla-querce/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://barutacanthuscennet.com/en;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://barutanda.com/en;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://baruthotels.com/en;available;E11D6EB;DOGRU;;;DOGRU;DOGRU;opus;"Barut Hemera oda listesi 28-30 Aralik; 2 Bedroom Residence €557 ve diger suitler gorunuyor."
+claude-haiku-5-5;https://capellahotels.com/en/capella-bangkok;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://capellahotels.com/en/capella-hanoi;available;E14A134;DOGRU;;;DOGRU;DOGRU;opus;"Capella Hanoi 27-29 Aralik; Deluxe Suite 56,440,000 VND ve Madama Butterfly Suite gorunuyor."
+claude-haiku-5-5;https://capellahotels.com/en/capella-singapore;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://capellahotels.com/en/capella-sydney;available;EE99B03;DOGRU;;;DOGRU;DOGRU;opus;"Sonuç sayfası 27-29 Aralık; Deluxe Room King A$1,540/gece, A$3,080 toplam görünüyor."
+claude-haiku-5-5;https://empirehotelistanbul.com/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://hoshinoya.com/tokyo/en/;available;EB80F77;BELIRSIZ;;;YANLIS;YANLIS;opus;"Takvim formu açık, arkada yalnız otel düzeyi liste; oda adı görünmüyor, S3=0."
+claude-haiku-5-5;https://hotelesencia.com/;unavailable;EE527C3;DOGRU;;;DOGRU;DOGRU;opus;Hotel Esencia 27-29 Aralik icin acik 'not available' hata mesaji gorunuyor.
+claude-haiku-5-5;https://singita.com/;available;E91D760;BELIRSIZ;;;DOGRU;DOGRU;opus;"28-30 sonuç sayfası, oda/fiyat var; ancak iddia edilen Mara River Tent USD 3,220 görüntülerde görünmüyor."
+claude-haiku-5-5;https://soneva.com/resorts/soneva-jani/;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://thecalilehotel.com/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://theokuratokyo.jp/en/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://wildland.scot/properties/hope/;unavailable;E454001;DOGRU;;;DOGRU;DOGRU;opus;"27-29 Aralik icin acik 'No properties available' mesaji; tum mulkler UNAVAILABLE etiketli."
+claude-haiku-5-5;https://www.adaremanor.com;unavailable;EAC3AF9;DOGRU;;;DOGRU;DOGRU;opus;"27-29 Aralık için 'There was no availability for your selection' açık mesajı; fiyatlar yalnız 30 Aralık."
+claude-haiku-5-5;https://www.ahilyafort.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.aman.com/hotels/aman-tokyo;unavailable;EBB67A4;BELIRSIZ;;;YANLIS;YANLIS;opus;"Takvim sayfasi; yalnizca 3 gece minimum konaklama uyarisi var, acik musaitlik-yok mesaji yok."
+claude-haiku-5-5;https://www.atlantis.com/atlantis-the-royal;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.belmond.com/hotels/north-america/mexico/riviera-maya/belmond-maroma-resort-and-spa/;unavailable;EA6128E;DOGRU;;;DOGRU;DOGRU;opus;"""No rooms found"" mesajı açık; check-in 28 Aralık, check-out 30 Aralık 2026 görevle aynı."
+claude-haiku-5-5;https://www.belmond.com/hotels/south-america/brazil/iguassu-falls/belmond-hotel-das-cataratas/;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/;available;EE10B56;DOGRU;;;DOGRU;DOGRU;opus;"Oda listesi, takvimde 26-28 Aralık seçili; Superior City View R$14,042 ve Deluxe R$14,579 görünüyor."
+claude-haiku-5-5;https://www.bhh.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.brp.ch/en;available;E67D5A7;DOGRU;;;DOGRU;DOGRU;opus;"27-29 Aralık sonuç sayfası; Superior Room City Best Available Rate CHF 550/gece görünüyor."
+claude-haiku-5-5;http://www.capellahotels.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.casabonavita.com/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.chivasom.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.divan.com.tr/;available;EC3E6AE;DOGRU;;;DOGRU;DOGRU;opus;"27-29 Aralık sonuç listesi; Superior Tek Yataklı 350 € (359,46 €), Kral Dairesi 3.465 € görünüyor."
+claude-haiku-5-5;https://www.divan.com.tr/otel/divan-istanbul-otel;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.dorchestercollection.com/los-angeles/the-beverly-hills-hotel;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.edenrockhotel.com;unavailable;E5A3E1B;BELIRSIZ;;;YANLIS;YANLIS;opus;"Yalnizca tarih secim takvimi (Etap 1); tarih secilmemis, sonuc sayfasi ve acik musaitlik-yok mesaji yok."
+claude-haiku-5-5;https://www.grandhotel.se;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.grandhoteltremezzo.com;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.hotel-du-cap-eden-roc.com;unavailable;ED991A9;BELIRSIZ;;;YANLIS;YANLIS;opus;"Tarihler doğru ama açık müsaitlik-yok/sold out mesajı yok; yalnız Villa Eleana 'contact us' görünüyor."
+claude-haiku-5-5;https://www.hotelthemitsui.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.hotelthemitsui.com/en/kyoto/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.jkplaces.com/jkparis/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.jumeirah.com;available;E554487;DOGRU;;;DOGRU;DOGRU;opus;"Jumeirah oda listesi 27-29 Aralik; Ocean Deluxe AED 3,880/gece ve diger odalar gorunuyor."
+claude-haiku-5-5;https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.lareserve-paris.com/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.lebristolparis.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.mandarinoriental.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.mandarinoriental.com/en/beijing/qianmen;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.mandarinoriental.com/en/hong-kong/;available;E16B6C6;DOGRU;;;DOGRU;DOGRU;opus;"28-30 Aralık oda listesi; City View $5,670 görünüyor, iddia edilen $6,300 görünmüyor; diğer fiyatlar uyumlu."
+claude-haiku-5-5;https://www.mandarinoriental.com/en/shenzhen/sukou;unavailable;E17E301;BELIRSIZ;;;YANLIS;YANLIS;opus;"Ana sayfa üzerinde takvim; seçili 28-29 Aralık görevle (26-28) farklı, müsaitlik-yok mesajı yok."
+claude-haiku-5-5;https://www.miiamo.com;unavailable;E9B1672;DOGRU;;;DOGRU;DOGRU;opus;27-29 Aralık için açık 'combination is not available' hata mesajı görünüyor.
+claude-haiku-5-5;https://www.nihi.com;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.oberoihotels.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.oetkercollection.com/hotels/le-bristol-paris/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.oneandonlyresorts.com/mandarina;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.orient-express.com/la-minerva/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.palacehoteltokyo.com/;unavailable;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.passalacqua.it/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.raffles.com/singapore/;available;EE0C520;DOGRU;;;DOGRU;DOGRU;opus;"Raffles oda listesi 27-29 Aralik; Courtyard Suite King US$3,822 ve diger odalar gorunuyor."
+claude-haiku-5-5;https://www.ritzparis.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.rosewoodhotels.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.rosewoodhotels.com/en/bangkok;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.rosewoodhotels.com/en/hong-kong;available;E670291;DOGRU;;;DOGRU;DOGRU;opus;"Rosewood Hong Kong Dec 27-29; Kowloon Peak View Room King HK$11,968 ve diger odalar gorunuyor."
+claude-haiku-5-5;https://www.rosewoodhotels.com/en/hotel-de-crillon;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.rosewoodhotels.com/en/london;available;E193493;DOGRU;;;DOGRU;DOGRU;opus;"Rosewood London Dec 27-29; Executive King Flexible Rate £956 ve diger odalar gorunuyor."
+claude-haiku-5-5;https://www.rosewoodhotels.com/en/sao-paulo;available;EAB2EAB;DOGRU;;;DOGRU;DOGRU;opus;"Rosewood Sao Paulo Dec 27-29; Deluxe King Advance Purchase R$3.465 ve diger odalar gorunuyor."
+claude-haiku-5-5;https://www.royalmansour.com;available;ECAEB88;BELIRSIZ;;;DOGRU;DOGRU;opus;"Etape 2 oda secimi 27-29 Aralik; Chambre Deluxe 8 000 MAD/nuit gorunuyor, diger odalar gorselde yok."
+claude-haiku-5-5;https://www.royalmansour.com/;available;EBEE5BE;BELIRSIZ;;;YANLIS;YANLIS;opus;"Etape 1 otel secim sayfasi; oda adi ve iddia edilen MAD fiyatlari hicbir gorselde yok."
+claude-haiku-5-5;https://www.sacher.com/en/vienna/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.singita.com;available;E717088;BELIRSIZ;;;DOGRU;DOGRU;opus;"27-29 sonuç sayfası; Ebony Lodge Suites ZAR 60 470 müsait. Mara River görüntülerde görülmedi."
+claude-haiku-5-5;https://www.thebocaraton.com;available;EF0D772;DOGRU;;;YANLIS;YANLIS;opus;"Yalnizca resort ici otel listesi (Yacht Club, Beach Club, Cloister) ve fiyatlar; oda adi gorunmuyor."
+claude-haiku-5-5;https://www.thefifthavenuehotel.com/;available;EE64941;DOGRU;;;DOGRU;DOGRU;opus;"Oda listesi 28-30 Aralik; Grand King $1,575, Corner King $1,675, City King $1,475 gorunuyor."
+claude-haiku-5-5;https://www.thegreenwichhotel.com/;available;E37D8D4;DOGRU;;;DOGRU;DOGRU;opus;"Select Room paneli 28-30 Aralık, 2 kişi; Superior King Room USD1,675/gece görünüyor."
+claude-haiku-5-5;https://www.thehousecollective.com/en/the-upper-house/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.thenorman.com/;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.thepointsaranac.com;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.weissenhaus.de;available;;DOGRU;;;;DOGRU;kural;
+claude-haiku-5-5;https://www.zannierhotels.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://all.accor.com/hotel/0561/index.en.shtml;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://all.accor.com/hotel/B1H7/index.en.shtml;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://baruthotels.com/en;available;EF73D6F;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://capellahotels.com/en/capella-bangkok;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://empirehotelistanbul.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://gleneagles.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://hoshinoya.com/tokyo/en/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://seminyak.potatohead.co/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://soneva.com/resorts/soneva-jani/;unavailable;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://thecalilehotel.com/;available;E3DA9DB;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://wildland.scot/properties/hope/;unavailable;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.adaremanor.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.ahilyafort.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.aman.com;available;EF3883D;DOGRU;DOGRU;0;DOGRU;DOGRU;opus;"27-29 Aralık sonuç sayfasında Susuki ¥683,520/gece görünüyor; Susuki Terrace görüntülerde yok ama karar için yeterli."
+gpt-5.6-luna;https://www.aman.com/hotels/aman-new-york;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.aman.com/resorts/amangiri;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.belmond.com/hotels/north-america/mexico/riviera-maya/belmond-maroma-resort-and-spa/;unavailable;ED17A26;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.belmond.com/hotels/south-america/brazil/iguassu-falls/belmond-hotel-das-cataratas/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.belmond.com/hotels/south-america/brazil/rio-de-janeiro/belmond-copacabana-palace/;available;E8452AD;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.belmond.com/hotels/south-america/peru/cusco/belmond-palacio-nazarenas/;unavailable;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.bhh.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.brp.ch/en;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.buergenstock.ch;available;E144120;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.casabonavita.com/;available;E89013C;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.casacipriani.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.claridges.co.uk;available;E1361CB;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.claridges.co.uk/;available;EE6079F;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.divan.com.tr/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.ellerman.co.za;unavailable;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.grandhotel.se;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.hotel-du-cap-eden-roc.com;unavailable;E09A25A;BELIRSIZ;YANLIS;0;YANLIS;YANLIS;opus;"Oda seçim adımında yalnız Villa Eleana (e-postayla rezervasyon) var; açık müsaitlik-yok mesajı yok, sadece genel sezon-kapanış metni."
+gpt-5.6-luna;https://www.hotelthemitsui.com;available;E802799;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.hotelthemitsui.com/en/kyoto/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.jkplaces.com/jkparis/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.jumeirah.com;available;E08B439;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.jumeirah.com/en/stay/dubai/jumeirah-marsa-al-arab;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.krugershalati.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.lareserve-paris.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.lebristolparis.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.macakizi.com/;unavailable;EFD1743;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.mandarinoriental.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.mandarinoriental.com/en/bangkok/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.mandarinoriental.com/en/beijing/qianmen;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.mandarinoriental.com/en/hong-kong/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.mandarinoriental.com/en/shenzhen/sukou;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.maybourne.com/en/hotels/claridges;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.miiamo.com;unavailable;E6CCC22;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.montecarlosbm.com/en/hotel-monaco/hotel-de-paris-monte-carlo;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.nemacolin.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.nihi.com;unavailable;E0A07BC;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.oetkercollection.com/hotels/le-bristol-paris/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.oneandonlyresorts.com/mandarina;available;E02F82C;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.orient-express.com/la-minerva/;available;E1F21C2;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.palacehoteltokyo.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.passalacqua.it/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.postranchinn.com;unavailable;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.ritzparis.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.rosewoodhotels.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.rosewoodhotels.com/en/bangkok;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.rosewoodhotels.com/en/castiglion-del-bosco;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.rosewoodhotels.com/en/hong-kong;available;EF7E4AC;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.rosewoodhotels.com/en/hotel-de-crillon;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.rosewoodhotels.com/en/london;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.rosewoodhotels.com/en/sao-paulo;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.royalmansour.com;available;E124FDE;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.royalmansour.com/;available;EAF39E8;BELIRSIZ;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.sacher.com/en/vienna/;available;EDEF48D;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.singita.com;available;E17B1D3;BELIRSIZ;DOGRU;0;YANLIS;YANLIS;opus;"Görünen tüm lodge'larda seçili tarihler için müsaitlik yok, yalnız alternatif tarihler; Mara River Tent görüntülerde hiç yok."
+gpt-5.6-luna;https://www.thebocaraton.com;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.thedatai.com/;unavailable;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.thefifthavenuehotel.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.thehousecollective.com/en/the-upper-house/;available;EEB9587;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.thenorman.com/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.thesavoylondon.com;available;E668CD4;DOGRU;DOGRU;1;;DOGRU;haiku;
+gpt-5.6-luna;https://www.titanic.com.tr/;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://www.weissenhaus.de;available;;DOGRU;;;;DOGRU;kural;
+gpt-5.6-luna;https://yucatan.chablehotels.com/;unavailable;E2F755A;DOGRU;DOGRU;1;;DOGRU;haiku;
